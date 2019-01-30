@@ -4,9 +4,9 @@ Buffer needs to be a power of 2.
 Make 2 arrays, one for real data, one for imaginary.  Zero out imaginary.
 
 To do the FFT:
-  FFT.Windowing(vReal, SAMPLE_SIZE, FFT_WIN_TYP_HAMMING, FFT_FORWARD);
-  FFT.Compute(vReal, vImag, SAMPLE_SIZE, FFT_FORWARD);
-  FFT.ComplexToMagnitude(vReal, vImag, SAMPLE_SIZE);
+`  FFT.Windowing(vReal, SAMPLE_SIZE, FFT_WIN_TYP_HAMMING, FFT_FORWARD);`  
+`  FFT.Compute(vReal, vImag, SAMPLE_SIZE, FFT_FORWARD);`  
+`  FFT.ComplexToMagnitude(vReal, vImag, SAMPLE_SIZE);`  
 
 This will fill the vReal array with the magnitudes...but only first half is valid.  
 That goes from 0 Hz to 1/2 your sample rate (go Nyquist!!!).
